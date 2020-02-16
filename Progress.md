@@ -4,29 +4,31 @@ This is a collection of gifs and thoughts made during the development of Project
 
 # Feb. 15
 
-[![Image from Gyazo](https://i.gyazo.com/f939a67fd3b495187e1163f91f5b4d5a.gif)](https://gyazo.com/f939a67fd3b495187e1163f91f5b4d5a)
-
 Final product at end of Day 1. Units have collision and also display their names when hovering over them. Trees too!
 
-[![Image from Gyazo](https://i.gyazo.com/e5563aa25694e56b2b9ed0161c757b33.gif)](https://gyazo.com/e5563aa25694e56b2b9ed0161c757b33)
+[![Image from Gyazo](https://i.gyazo.com/f939a67fd3b495187e1163f91f5b4d5a.gif)](https://gyazo.com/f939a67fd3b495187e1163f91f5b4d5a)
 
 Success!
 
-[![Image from Gyazo](https://i.gyazo.com/d1a6f1429fbad1ba7a32a32437f8e444.gif)](https://gyazo.com/d1a6f1429fbad1ba7a32a32437f8e444)
+[![Image from Gyazo](https://i.gyazo.com/e5563aa25694e56b2b9ed0161c757b33.gif)](https://gyazo.com/e5563aa25694e56b2b9ed0161c757b33)
 
 Weird bug that happened when we were trying to have multiple controllable characters.
 
-[![Image from Gyazo](https://i.gyazo.com/81cba1c0518ba5c491a2bbc3d7cd439c.gif)](https://gyazo.com/81cba1c0518ba5c491a2bbc3d7cd439c)
+[![Image from Gyazo](https://i.gyazo.com/d1a6f1429fbad1ba7a32a32437f8e444.gif)](https://gyazo.com/d1a6f1429fbad1ba7a32a32437f8e444)
 
 Our ball has been replaced with a goblin thing.
 
-[![Image from Gyazo](https://i.gyazo.com/ae8c0e7ed5bf341c40c561a00c3f787b.gif)](https://gyazo.com/ae8c0e7ed5bf341c40c561a00c3f787b)
+[![Image from Gyazo](https://i.gyazo.com/81cba1c0518ba5c491a2bbc3d7cd439c.gif)](https://gyazo.com/81cba1c0518ba5c491a2bbc3d7cd439c)
 
 We now have a movable red ball and a grid with white walls (Which don't do anything yet)
 
-[![Image from Gyazo](https://i.gyazo.com/b73ba2176fe741dfb60bd481a7703d71.gif)](https://gyazo.com/b73ba2176fe741dfb60bd481a7703d71)
+[![Image from Gyazo](https://i.gyazo.com/ae8c0e7ed5bf341c40c561a00c3f787b.gif)](https://gyazo.com/ae8c0e7ed5bf341c40c561a00c3f787b)
 
 Beginnings. Starts with Asteroids prototype.
+
+[![Image from Gyazo](https://i.gyazo.com/b73ba2176fe741dfb60bd481a7703d71.gif)](https://gyazo.com/b73ba2176fe741dfb60bd481a7703d71)
+
+
 
 
 
