@@ -4,11 +4,11 @@ This is a collection of gifs and thoughts made during the development of Project
 
 # Feb. 15
 
-Final product at end of Day 1. Units have collision and also display their names when hovering over them. Trees too!
+Final product at end of Day 1. Units and walls have collision and also display their names when hovering over them. Also there is trees for walls
 
 [![Image from Gyazo](https://i.gyazo.com/f939a67fd3b495187e1163f91f5b4d5a.gif)](https://gyazo.com/f939a67fd3b495187e1163f91f5b4d5a)
 
-Success!
+Success 😤
 
 [![Image from Gyazo](https://i.gyazo.com/e5563aa25694e56b2b9ed0161c757b33.gif)](https://gyazo.com/e5563aa25694e56b2b9ed0161c757b33)
 
