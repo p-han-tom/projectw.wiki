@@ -1,4 +1,8 @@
-February 15
+## Introduction
+
+This is a collection of gifs and thoughts made during the development of Project W.
+
+# February 15
 
 [Asteroid game?](https://gyazo.com/b73ba2176fe741dfb60bd481a7703d71)
 
