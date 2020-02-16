@@ -1,8 +1,7 @@
 February 15
 [Asteroid game?](https://gyazo.com/b73ba2176fe741dfb60bd481a7703d71)
 
-[Simple grid with walls and a ball that can be moved by clicking on a tile. The walls don't do anything yet though]
-(https://gyazo.com/ae8c0e7ed5bf341c40c561a00c3f787b)
+[Simple grid with walls and a ball that can be moved by clicking on a tile. The walls don't do anything yet though](https://gyazo.com/ae8c0e7ed5bf341c40c561a00c3f787b)
 [No more red circle. There is now a goblin thing.](https://gyazo.com/81cba1c0518ba5c491a2bbc3d7cd439c)
 
 [Progress on controlling multiple characters](https://gyazo.com/d1a6f1429fbad1ba7a32a32437f8e444)
