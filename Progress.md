@@ -2,6 +2,12 @@
 
 This is a collection of gifs and thoughts made during the development of Project W. Watch all in 4 months.
 
+# Feb. 16
+
+New font
+
+[![Image from Gyazo](https://i.gyazo.com/eb4b98b0de2f1d336d25ec8c6909a166.gif)](https://gyazo.com/eb4b98b0de2f1d336d25ec8c6909a166)
+
 # Feb. 15
 
 Final product at end of Day 1. Units and walls have collision and also display their names when hovering over them. Also there is trees for walls
