@@ -6,8 +6,7 @@ This is a collection of gifs and thoughts made during the development of Project
 
 Added mud tiles
 
-[![Image from Gyazo](https://gyazo.com/00bbbe68601e3f98d1f67adbca01e3f8)]
-(https://gyazo.com/00bbbe68601e3f98d1f67adbca01e3f8)
+[![Image from Gyazo](https://i.gyazo.com/00bbbe68601e3f98d1f67adbca01e3f8.gif)](https://gyazo.com/00bbbe68601e3f98d1f67adbca01e3f8)
 
 New font
 
