@@ -4,12 +4,14 @@ This is a collection of gifs and thoughts made during the development of Project
 
 # Feb. 16
 
+Added mud tiles
+
 [![Image from Gyazo](https://gyazo.com/00bbbe68601e3f98d1f67adbca01e3f8)]
 (https://gyazo.com/00bbbe68601e3f98d1f67adbca01e3f8)
 
 New font
 
-[![Image from Gyazo](https://i.gyazo.com/eb4b98b0de2f1d336d25ec8c6909a166.gif)](https://gyazo.com/eb4b98b0de2f1d336d25ec8c6909a166)
+[![Image from Gyazo](https://i.gyazo.com/00bbbe68601e3f98d1f67adbca01e3f8.gif)](https://gyazo.com/00bbbe68601e3f98d1f67adbca01e3f8)
 
 # Feb. 15
 
