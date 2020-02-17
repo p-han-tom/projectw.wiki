@@ -1,17 +1,17 @@
 Every unit has different stats that influence their capabilities during combat. Stats can be changed through buffs or debuffs applied during combat, or through the use of items.
 
-**Main stats** are general stats that also influence other substats.
+**Main stats** are general stats that can influence other substats.
 
 **Substats** are more specific to different situations and do not influence other stats.
 
 **Item/Buff only stats** are like substats, but can only be achieved through the use of different items or buffs and not through main stats.
 
 # Main Stats
-**HP** - Amount of damage the unit can take before it dies
+**HP** - Amount of damage the unit can take before it dies.
 
-**Attack** - The damage that physical abilities do will scale with this stat and slightly influences initiative
+**Attack** - The damage that physical abilities do will scale with this stat and slightly influences initiative.
 
-**Intelligence** - The damage that magic abilities do will scale with this stat. Influences cool down reduction
+**Arcana** - The damage that magic abilities do will scale with this stat. Influences cool down reduction.
 
 **Resistance** - Influences physical resistance, magic resistance.
 
