@@ -12,7 +12,7 @@ Added mud tile textures. Mud tiles cost extra movement points to traverse.
 
 [![Image from Gyazo](https://i.gyazo.com/00bbbe68601e3f98d1f67adbca01e3f8.gif)](https://gyazo.com/00bbbe68601e3f98d1f67adbca01e3f8)
 
-New font
+New font and new mud tiles.
 
 [![Image from Gyazo](https://i.gyazo.com/00bbbe68601e3f98d1f67adbca01e3f8.gif)](https://gyazo.com/00bbbe68601e3f98d1f67adbca01e3f8)
 
