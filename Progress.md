@@ -2,9 +2,16 @@
 
 This is a collection of gifs and thoughts made during the development of Project W. Watch all in 4 months.
 
+# Feb. 17
+
+Units now have collision so they cannot move past each other. 
+
+[![Image from Gyazo](https://i.gyazo.com/00afd6ec645d1f0bcf80d0eb207e8e2b.gif)](https://gyazo.com/00afd6ec645d1f0bcf80d0eb207e8e2b)
+
+
 # Feb. 16
 
-Final product at the end of Day 2. All units now have a movement range which is displayed with green highlighting. We also made a preliminary trap object that doesn't do anything (yet).
+Final product from today. All units now have a movement range which is displayed with green highlighting. We also made a preliminary trap object that doesn't do anything (yet).
 
 [![Image from Gyazo](https://i.gyazo.com/1d892d4934f652a3639e811b1c5b3eac.gif)](https://gyazo.com/1d892d4934f652a3639e811b1c5b3eac)
 
@@ -18,7 +25,7 @@ New font and new text boxes for units.
 
 # Feb. 15
 
-Final product at end of Day 1. Units and walls have collision and also display their names when hovering over them. Also there are trees for walls
+Final product from today. Units and walls have collision and also display their names when hovering over them. Also there are trees for walls.
 
 [![Image from Gyazo](https://i.gyazo.com/f939a67fd3b495187e1163f91f5b4d5a.gif)](https://gyazo.com/f939a67fd3b495187e1163f91f5b4d5a)
 
