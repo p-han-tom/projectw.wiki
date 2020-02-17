@@ -4,7 +4,11 @@ This is a collection of gifs and thoughts made during the development of Project
 
 # Feb. 16
 
-Added mud tiles
+Final product at the end of Day 2. All units now have a movement range which is displayed with green highlighting. We also made a preliminary trap object that doesn't do anything (yet).
+
+[![Image from Gyazo](https://i.gyazo.com/1d892d4934f652a3639e811b1c5b3eac.gif)](https://gyazo.com/1d892d4934f652a3639e811b1c5b3eac)
+
+Added mud tile textures. Mud tiles cost extra movement points to traverse.
 
 [![Image from Gyazo](https://i.gyazo.com/00bbbe68601e3f98d1f67adbca01e3f8.gif)](https://gyazo.com/00bbbe68601e3f98d1f67adbca01e3f8)
 
