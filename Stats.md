@@ -1,4 +1,10 @@
-Every unit has a couple MAIN stats, as well as some substats that are influenced by the main stats.
+Every unit has different stats that influence their capabilities during combat. Stats can be changed through buffs or debuffs applied during combat, or through the use of items.
+
+**Main stats** are general stats that also influence other substats.
+
+**Substats** are more specific to different situations and do not influence other stats.
+
+**Item/Buff only stats** are like substats, but can only be achieved through the use of different items or buffs and not through main stats.
 
 # Main Stats
 **HP** - Amount of damage the unit can take before it dies
