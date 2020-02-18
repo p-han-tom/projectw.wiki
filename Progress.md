@@ -2,6 +2,10 @@
 
 This is a collection of gifs and thoughts made during the development of Project W. Watch all in 4 months.
 
+**Open source status:** Coming soon
+
+**Actual name status:** Coming soon
+
 # Feb. 17
 
 Units now have collision so they cannot move past each other. 
