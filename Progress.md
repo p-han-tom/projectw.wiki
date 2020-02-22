@@ -6,6 +6,12 @@ This is a collection of gifs and thoughts made during the development of Project
 
 **Actual name status:** Coming soon
 
+# Feb. 22
+
+A lot of the work we have been doing in the past few days has been behind the scenes. We are implementing class systems, stats, abilities, and skills, so there are not many visuals to pay off (yet!). Here's one skill we have so far. It's called Zeal and it has a 10% activation chance. When Zeal triggers, the current unit gets an extra turn. 
+
+[![Image from Gyazo](https://i.gyazo.com/a3bc4f55103e471911430c00a0e83028.gif)](https://gyazo.com/a3bc4f55103e471911430c00a0e83028)
+
 # Feb. 17
 
 Units now have collision so they cannot move past each other. 
