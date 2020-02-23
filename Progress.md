@@ -8,6 +8,12 @@ This is a collection of gifs and thoughts made during the development of Project
 
 # Feb. 22
 
+We are still working on the skill and ability system, but we have implemented a new HUD using the Scene2D library from LibGDX. We also polished up some visuals today.
+
+[![Image from Gyazo](https://i.gyazo.com/31cae92bd07db0c359c0d3365885fbc4.gif)](https://gyazo.com/31cae92bd07db0c359c0d3365885fbc4)
+
+# Feb. 21
+
 A lot of the work we have been doing in the past few days has been behind the scenes. We are implementing class systems, stats, abilities, and skills, so there are not many visuals to show (yet!). Here's one skill we have so far. It's called Zeal and it has a 10% activation chance. When Zeal triggers, the current unit gets an extra turn. 
 
 [![Image from Gyazo](https://i.gyazo.com/a3bc4f55103e471911430c00a0e83028.gif)](https://gyazo.com/a3bc4f55103e471911430c00a0e83028)
