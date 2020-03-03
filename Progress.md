@@ -6,6 +6,12 @@ This is a collection of gifs and thoughts made during the development of Project
 
 **Actual name status:** Coming soon
 
+# March. 3
+
+The ability system is still in the works. We have made a basic melee attack ability that is able to display the range of the attack.
+
+[![Image from Gyazo](https://i.gyazo.com/cc210c1a01ba4210e61c084e61c697a4.gif)](https://gyazo.com/cc210c1a01ba4210e61c084e61c697a4)
+
 # Feb. 22
 
 We are still working on the skill and ability system, but we have implemented a new HUD using the Scene2D library from LibGDX. We also polished up some visuals today.
