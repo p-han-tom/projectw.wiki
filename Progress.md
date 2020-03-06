@@ -6,6 +6,12 @@ This is a collection of gifs and thoughts made during the development of Project
 
 **Actual name status:** Coming soon
 
+# March. 5
+
+Added more ability options to the ability HUD.
+
+[![Image from Gyazo](https://i.gyazo.com/e8c71feb5740263a23749049cbde0630.gif)](https://gyazo.com/e8c71feb5740263a23749049cbde0630)
+
 # March. 3
 
 The ability system is still in the works. We have made a basic melee attack ability that is able to display the range of the attack.
