@@ -10,6 +10,7 @@ This is a collection of gifs and thoughts made during the development of Project
 
 Our first animation for an ability: Fireball. Fireball also does splash damage, but we have yet to animate that.
 
+[![Image from Gyazo](https://i.gyazo.com/a98f2d8ca2987a12d91f32022402442c.gif)](https://gyazo.com/a98f2d8ca2987a12d91f32022402442c)
 
 # March. 5
 
