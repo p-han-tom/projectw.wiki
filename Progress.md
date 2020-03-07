@@ -6,6 +6,11 @@ This is a collection of gifs and thoughts made during the development of Project
 
 **Actual name status:** Coming soon
 
+# March. 7
+
+Our first animation for an ability: Fireball. Fireball also does splash damage, but we have yet to animate that.
+
+
 # March. 5
 
 Added more ability options to the ability HUD.
